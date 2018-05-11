@@ -8,15 +8,19 @@ We do have a final pitch deck. You will find it attached.
 + [video pitch](https://www.youtube.com/watch?v=LcfWvdRbRWk) for VRT sandbox
 
 The summary of our project is: 
-[TBD]
+[TBCompleted]
+The purpose is to allow people to easily go from an heard story to the fact/data it's based upon. This should doable outside of the commonly used media channel (which are not trusted any more by some part of the population).
+To achieve this, we want to create a platform where public can access reliable and unbiased data and where a self managed community would gather to provide materials (article, infographics ...) based on those data and made within a strict journalistic ethic.
+
+The self management aspect of the community is intended to avoid as much as possible any bias of any sort and in the same time to allow any part of the population to access both data and analysis without restriction.
 
 We have a fab team selfie. You can find this attached as well.
-+ ![our team](https://files.slack.com/files-pri/TAEHB5SAD-FAEE3EYG0/img_20180428_171308.jpg)
++ ![our team](https://github.com/mlefevre/citizenPressAgency/tree/master/docs/pictures/team.jpg)
 
 We did take pictures of our road map, drawings, etc. It's all attached.
 [cf Slack thread]
-* ![](https://files.slack.com/files-pri/TAEHB5SAD-FAEE6302U/img_20180428_170458.jpg)
-* ![](https://files.slack.com/files-pri/TAEHB5SAD-FAEJN4S8H/img_20180428_170622.jpg)
+* ![](docs/pictures/HB_roadmap.jpg)
+* ![](docs/pictures/HB_projectFirstDraft.jpg)
 
 We're feeling generally enthusiastic about continuing our project.
 
