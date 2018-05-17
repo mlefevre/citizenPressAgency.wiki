@@ -15,13 +15,15 @@ He is the one chosen by a new contributor to help him in the whole article creat
 # Accreditations
 _(Also calls levels)_  
 The different levels a user may have and what roles it allows (in importance order _from lower to highest_)
-1. local
-2. people
-3. sport
-4. economy
-5. international
+1. [[Local]]
+2. [[People]]
+3. [[Sport]]
+4. [[Economy]]
+5. [[International]]
+As you may have guess, those are inspired by various press thema. Of course they are arbitrarily ordered and I'm willing to change this order if someone feels it's wrong ;)
 
-# Reputation improvement
+# Reputation management
+## Improvement
 How the reputation of a user may improve.
 - write an article which is validated (released)
 - write an article which is bought by corporate user for publication.
@@ -29,4 +31,6 @@ How the reputation of a user may improve.
 - accept a tutor role and assuming it
 - ...
 
-The amount of gained reputation must steal be defined for those actions
+The amount of gained reputation must still be defined for those actions
+## Degradation
+- Not answering a review request.
