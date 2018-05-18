@@ -15,11 +15,11 @@ He is the one chosen by a new contributor to help him in the whole article creat
 # Accreditations
 _(Also calls levels)_  
 The different levels a user may have and what roles it allows (in importance order _from lower to highest_)
-1. [[Local]]
+1. [[Local|Local press users]]
 2. [[People]]
 3. [[Sport]]
 4. [[Economy]]
-5. [[International]]
+5. [[International]]  
 As you may have guess, those are inspired by various press thema. Of course they are arbitrarily ordered and I'm willing to change this order if someone feels it's wrong ;)
 
 # Reputation management
